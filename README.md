@@ -17,14 +17,6 @@ Later parts live in separate repositories, linked below. Some of those repositor
 | 4 | Testing Express and administration | [`part04/`](part04/) |
 | 5 | Testing React apps and end-to-end tests | [`part05/`](part05/) |
 
-```text
-├── part00/     # Web Fundamentals
-├── part01/     # React
-├── part02/     # Axios, Effect Hooks, and CSS
-├── part03/     # Node.js & Express
-├── part04/     # Testing Express & Administration
-└── part05/     # Testing React Apps & E2E
-```
 
 ---
 
@@ -36,10 +28,7 @@ Later parts live in separate repositories, linked below. Some of those repositor
 | 7 | Custom hooks and build tools | [fullstack-open-part07](https://github.com/Kopfdreher/fullstack-open-part07) |
 | 8 | GraphQL | [fullstack-open-part08](https://github.com/Kopfdreher/fullstack-open-part08) |
 | 9 | TypeScript | [fullstack-open-part09](https://github.com/Kopfdreher/fullstack-open-part09) |
-| 10 | React Native | [fullstack-open-part10](https://github.com/Kopfdreher/fullstack-open-part10) |
 | 11 | CI/CD | [fullstack-open-part11](https://github.com/Kopfdreher/fullstack-open-part11) |
-| 12 | Containers | [fullstack-open-part12](https://github.com/Kopfdreher/fullstack-open-part12) |
-| 13 | Relational databases | [fullstack-open-part13](https://github.com/Kopfdreher/fullstack-open-part13) |
 | 14 | Next.js | [fullstack-open-part14](https://github.com/Kopfdreher/fullstack-open-part14) |
 
 ---
